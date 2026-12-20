@@ -1,4 +1,5 @@
-## Hi there 👋
+## Welcome to Teri's GitHub 👋
+Work In Progress
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
