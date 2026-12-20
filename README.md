@@ -6,7 +6,7 @@ My academic background is in recording technology, informatics, business / manag
 
 **🧨 Impact**
 - Engineering leadership at IPO'd companies such as Jamf, CDW
-- IT Solutions Market Framework adopted by Booz Allen executive leadership, contributing to best fiscal year since 2010 IPO (stock +45% YoY)
+- IT Solutions Market Framework adopted by Booz Allen executive leadership, contributing to best fiscal year since 2010 IPO (stock +45% YoY FY24)
 - Corporate awards given at CDW (CHEERS), DePaul University (Staff Quality Award), Booz Allen Hamilton (Diamond Award)
 - 13+ year member of the Audio Engineering Society, which was awarded at Technical Merit GRAMMY (2023), same year as a published DEI group paper I contributed to
 
