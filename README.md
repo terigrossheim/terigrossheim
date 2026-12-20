@@ -16,7 +16,7 @@
 - MBA MIS/Consumer Insights, DePaul University Kellstadt Graduate School of Business
 - MS Music Technology (Informatics), Indiana University Bloomington
 - BM Recording Technology (cum laude), University of Wisconsin - Oshkosh
-- 40+ tech/design/mgt certifications (check out my LinkedIn profile in left column for complete list)
+- 40+ tech/design/mgt certifications (check out my LinkedIn profile for complete list)
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
