@@ -2,7 +2,7 @@
 
 **I'm a IT / Tech Professional with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology.**
 
-## My academic background is in recording technology, informatics, management information systems, and consumer insights (data-driven marketing). I've also taught undergraduate courses in audio production.
+My academic background is in recording technology, informatics, management information systems, and consumer insights (data-driven marketing). I've also taught undergraduate courses in audio production.
 
 ⚡ Fun fact: Early in my career, I lived in the San Francisco Bay Area where I interned on a multi-GRAMMY Award winning recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the audio industry. That piqued my trajectory into computing. I worked at a startup called WaveMachine Labs after completing graduate studies at Indiana University, whose product also had a Technical Excellence in Creativity (TEC) nomination in 2012.
 
