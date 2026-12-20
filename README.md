@@ -1,6 +1,6 @@
 ## Welcome to Teri's GitHub 👋
 
-**I'm a IT / Tech Professional with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology.**
+**I'm a IT / Tech leader with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology.**
 
 **🧨 Impact**
 - Engineering leadership at IPO'd companies such as Jamf, CDW
