@@ -5,7 +5,7 @@ I'm a IT / Tech Professional with a focus on data/AI, cloud computing, cybersecu
 
 My academic background is in the recording arts, informatics, management information systems, and consumer insights (data-driven marketing). I've also taught undergraduate courses in audio production.
 
-Early in my career, I lived in the San Francisco Bay Area to intern on a multi-GRAMMY Award winning recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the recording industry. That piqued my trajectory into computing. I worked at a startup called WaveMachine Labs after grad school, whose product also had a Technical Excellence in Creativity (TEC) nomination in 2012.
+Early in my career, I lived in the San Francisco Bay Area where I interned on a multi-GRAMMY Award winning recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the recording industry. That piqued my trajectory into computing. I worked at a startup called WaveMachine Labs after grad school, whose product also had a Technical Excellence in Creativity (TEC) nomination in 2012.
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
