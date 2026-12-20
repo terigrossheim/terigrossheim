@@ -10,7 +10,7 @@
 
 ⚡ Fun fact: Early in my career, I lived in the San Francisco Bay Area where I interned on a multi-GRAMMY Award winning recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the audio industry. That piqued my trajectory into computing and helped me land a graduate assistantship at Indiana University, where I received full tuition to attend the School of Informatics, before it was named after ServiceNow Founder Fred Luddy. I worked at a startup called WaveMachine Labs after completing my IU graduate studies, whose product also had a Technical Excellence in Creativity (TEC) nomination in 2012.
 
-🎓 Education
+**🎓 Education**
 - MBA MIS/Consumer Insights, DePaul University Kellstadt Graduate School of Business
 - MS Music Technology (Informatics), Indiana University Bloomington
 - BM Recording Technology, University of Wisconsin - Oshkosh
