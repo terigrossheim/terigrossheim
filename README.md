@@ -1,5 +1,11 @@
 ## Welcome to Teri's GitHub 👋
-Work In Progress
+**Work In Progress**
+
+I'm a IT / Tech Professional with a focus on data/AI, cloud computing, cybersecurity, IT modernization, Apple, and music technology.
+
+My academic background in the recording arts, informatics, management information systems, and consumer insights (data-driven marketing). I've also taught undergraduate courses in audio production.
+
+Early in my career, I interned on a multi-GRAMMY Award winning recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the recording industry (aka the Oscars). That piqued my trajectory into computing. I worked at a startup called WaveMachine Labs after grad school, whose product also had a Technical Excellence in Creativity (TEC) nomination in 2012.
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
