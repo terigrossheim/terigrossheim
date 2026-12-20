@@ -2,8 +2,6 @@
 
 **I'm a IT / Tech Professional with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology.**
 
-My academic background is in recording technology, informatics, business / management information systems, and consumer insights (data-driven marketing). I've also taught undergraduate courses in audio production.
-
 **🧨 Impact**
 - Engineering leadership at IPO'd companies such as Jamf, CDW
 - IT Solutions Market Framework adopted by Booz Allen executive leadership, contributing to best fiscal year since 2010 IPO (stock +45% YoY FY24)
