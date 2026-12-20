@@ -1,9 +1,9 @@
 ## Welcome to Teri's GitHub 👋
 
 **I'm a IT / Tech Professional with a focus on:
-<ul>
+<ol>
 <p>data/AI<</p>, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology
-</ul>
+</ol>
 
 My academic background is in recording technology, informatics, business / management information systems, and consumer insights (data-driven marketing). I've also taught undergraduate courses in audio production.
 
