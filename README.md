@@ -14,7 +14,7 @@
 **🎓 Education**
 - MBA MIS/Consumer Insights, DePaul University Kellstadt Graduate School of Business
 - MS Music Technology (Informatics), Indiana University Bloomington
-- BM Recording Technology, University of Wisconsin - Oshkosh
+- BM Recording Technology (cum laude), University of Wisconsin - Oshkosh
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
