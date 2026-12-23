@@ -10,7 +10,7 @@
 - Media Arts Faculty Peer Award: Highest student usage of LMS by students among media arts faculty (The Illinois Institute of Art - Chicago)
 - I was part of the engineering team that built Apple's supply chain under CEO Tim Cook (Engineer @ Corporate Reseller Partners such as CDW, Connection). I would've been a Technical Program Manager (TPM) @ Apple, but had a non-compete agreement held against me, so could not accept the role
 
-**✔️ Core Competencies** 
+**✏️ Core Competencies** 
 
 | IT | Data/AI | Other 
 | --- | --- | -- |
