@@ -13,7 +13,7 @@
 **✏️ Core Competencies** 
 
 | IT | Data/AI | Other 
-| --- | --- | -- |
+| :---: | :---: | :--: |
 | Apple: MDM, macOS, iOS, Unix, Scripting | TBA | TBA |
 | Infrastructure: Storage, Cloud, Security | TBA | TBA |
 | Cloud: AWS, GCP, Kubernetes, SDN | TBA | TBA |
