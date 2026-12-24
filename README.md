@@ -1,6 +1,6 @@
 ## Welcome to Teri's GitHub 👋
 
-**I'm a IT / Tech leader with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology.**
+**I'm a IT / Tech leader with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology. A native Midwesterner, I've lived/worked in a variety of metros over the course of my career including San Francisco, Chicago, DC Metro/Northern VA, Indianapolis, and Denver/CO Western Slope.**
 
 **🧨 Impact**
 - Engineering leadership at IPO'd companies such as Jamf, CDW
