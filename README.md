@@ -19,7 +19,7 @@
 | Cloud: AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps | Generative AI: MSFT CoPilot, ChatGPT | TBA |
 | MGT: Project/Program Mgt, Atlassian Suite | Intelligent Document Processing (IdP) | TBA |
 | GRC: Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
-|  | Data: Informatics, Machine Learning, Information Retrieval | TBA |
+| Databases: RDBS/MySQL, NoSQL | Data: Informatics, Machine Learning, Information Retrieval | TBA |
 |  | Platforms: Google Vertex AI/BigQuery | TBA |
 
 **⚡ Fun Fact** 
