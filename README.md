@@ -12,7 +12,7 @@
 
 **✏️ Core Competencies** 
 
-| IT | Data/AI | Other |
+| IT/Tech | Data/AI | Other |
 | :---: | :---: | :--: |
 | **Apple:** MDM, macOS, iOS, Unix/Linux, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | TBA |
 | **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | TBA |
