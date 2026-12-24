@@ -21,7 +21,7 @@
 | GRC: Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
 | Databases: RDBS/MySQL, NoSQL | Data: Informatics, Machine Learning, Information Retrieval | TBA |
 | Front-End: Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | Platforms: Google Vertex AI/BigQuery | TBA |
-| ITSM: ServiceNow, FreshService  | Platforms: Google Vertex AI/BigQuery | TBA |
+| ITSM: ServiceNow, FreshService  | | TBA |
 
 **⚡ Fun Fact** 
 
