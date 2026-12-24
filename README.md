@@ -20,6 +20,7 @@
 | MGT: Project/Program Mgt, Atlassian Suite | Intelligent Document Processing (IdP) | TBA |
 | GRC: Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
 |  | Data: Informatics, Machine Learning, Information Retrieval | TBA |
+|  | Platforms: Google Vertex AI/BigQuery | TBA |
 
 **⚡ Fun Fact** 
 
