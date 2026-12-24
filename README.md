@@ -16,7 +16,7 @@
 | :---: | :---: | :--: |
 | Apple: MDM, macOS, iOS, Unix, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | TBA |
 | Infrastructure: Storage, Cloud, Security, Performance | Tools: PowerBI, Informatica, Tableau, Stata, IBM SPSS | TBA |
-| Cloud: AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps | Generative AI, MSFT CoPilot | TBA |
+| Cloud: AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps | Generative AI: MSFT CoPilot, ChatGPT | TBA |
 | MGT: Project/Program Mgt, Atlassian Suite | Intelligent Document Processing (IdP) | TBA |
 | GRC: Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI | TBA |
 
