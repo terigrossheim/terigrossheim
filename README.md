@@ -14,8 +14,8 @@
 
 | IT | Data/AI | Other 
 | :---: | :---: | :--: |
-| Apple: MDM, macOS, iOS, Unix, Scripting | TBA | TBA |
-| Infrastructure: Storage, Cloud, Security, Performance | TBA | TBA |
+| Apple: MDM, macOS, iOS, Unix, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | TBA |
+| Infrastructure: Storage, Cloud, Security, Performance | Tools: PowerBI, Informatica, Tableau | TBA |
 | Cloud: AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps | TBA | TBA |
 | MGT: Project/Program Mgt, Atlassian Suite | TBA | TBA |
 | GRC: Policy, Frameworks, NIST, RMF, FedRAMP | TBA | TBA |
