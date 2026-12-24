@@ -16,11 +16,12 @@
 | :---: | :---: | :--: |
 | Apple: MDM, macOS, iOS, Unix/Linux, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | TBA |
 | Infrastructure: Storage, Cloud, Security/Cybersecurity, Performance | Tools: PowerBI, Informatica, Tableau, Stata, IBM SPSS | TBA |
-| Cloud: AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps | Generative AI: MSFT CoPilot, ChatGPT | TBA |
-| MGT: Project/Program Mgt, Atlassian Suite | Intelligent Document Processing (IdP) | TBA |
+| Cloud: AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | Generative AI: MSFT CoPilot, ChatGPT | TBA |
+| MGT: Project/Program Mgt, Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | TBA |
 | GRC: Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
 | Databases: RDBS/MySQL, NoSQL | Data: Informatics, Machine Learning, Information Retrieval | TBA |
 | Front-End: Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | Platforms: Google Vertex AI/BigQuery | TBA |
+| ITSM: ServiceNow, FreshService  | Platforms: Google Vertex AI/BigQuery | TBA |
 
 **⚡ Fun Fact** 
 
