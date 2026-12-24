@@ -21,8 +21,8 @@
 | **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | TBA |
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | TBA |
-| **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API) | TBA |
-| Robotic Process Automation (RPA), Automation | Model Context Protocol (MCP) | TBA |
+| **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | TBA |
+| Robotic Process Automation (RPA), Automation | | TBA |
 
 **⚡ Fun Fact** 
 
