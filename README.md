@@ -35,8 +35,16 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 - 40+ tech/design/mgt certifications (check out my LinkedIn profile for complete list)
 
 **👩🏻‍⚕️ Professional Organizations**
-- **Audio Engineering Society:** 13+ year member, served on international & domestic committees (Student Delegate Assembly, Education Co-Chair for 3x conferences, Chicago AES Section treasurer/committeeperson/webmaster & social media, DEI Committee, AI/ML Committee)
-- **Association of Computing Machinery (ACM):** Chicago Chapter Presenter/Panelist, DC Chapter Co-Organizer
+- **Audio Engineering Society:** 13+ year member, served on international & domestic committees:
+- Student Delegate Assembly Chair & Vice-Chair North America, Co-Editor of SDA website v1.0, Authored Technical Articles
+- Education Co-Chair for 3x conferences (125th SF, 126th Munich, 127th NYC)
+- Chicago AES Section: Treasurer/Committeeperson/Webmaster, Social Media, Migrated legacy HTML website to modern CMS HQ platform
+- DEI Committee: Co-authored published paper accepted / presented at 155th AES Convention (NYC)
+- AI/ML Committee
+
+- **Association of Computing Machinery (ACM):**
+- Chicago Chapter Presenter/Panelist
+- DC Chapter Co-Organizer
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
