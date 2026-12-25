@@ -35,7 +35,7 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 - 40+ tech/design/mgt certifications (check out my LinkedIn profile for complete list)
 
 **👩🏻‍⚕️ Professional Organizations**
-- **Audio Engineering Society:** Served on international & domestic committees (Student Delegate Assembly, Education Co-Chair for 3x conferences, Chicago AES Section, DEI Committee, AI/ML Committee)
+- **Audio Engineering Society:** 13+ year member, served on international & domestic committees (Student Delegate Assembly, Education Co-Chair for 3x conferences, Chicago AES Section, DEI Committee, AI/ML Committee)
 - **Association of Computing Machinery (ACM):** Presenter, DC Chapter Co-Organizer
 
 <!--
