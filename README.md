@@ -1,6 +1,6 @@
 ## Welcome to Teri's GitHub 👋
 
-**I'm a IT / Tech leader with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology. A Midwestern native, I've lived/worked in a variety of metros over the course of my career including the San Francisco Bay Area, Chicago, DC Metro/Northern VA, Indianapolis, and Denver/CO Western Slope.**
+**I'm a IT / Tech leader with a focus on data/AI, cloud computing, cybersecurity, IT modernization,  solution architecture, Apple, and music technology. A Midwestern native, I've lived/worked in a variety of metros (and remote) over the course of my career including the San Francisco Bay Area, Chicago, DC Metro/Northern VA, Indianapolis, and Denver/CO Western Slope.**
 
 **🧨 Impact**
 - Engineering leadership at IPO'd companies such as Jamf, CDW
@@ -22,7 +22,7 @@
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | TBA |
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | TBA |
 | **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | TBA |
-| Robotic Process Automation (RPA), Automation | | TBA |
+| Robotic Process Automation (RPA), Automation, Business Process Re-engineering (BPR) | | TBA |
 
 **⚡ Fun Fact** 
 
