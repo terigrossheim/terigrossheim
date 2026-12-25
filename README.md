@@ -14,7 +14,7 @@
 
 | IT/Tech | Data/AI | Other |
 | :---: | :---: | :--: |
-| **Apple:** MDM, macOS, iOS, Unix/Linux, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | TBA |
+| **Apple:** MDM, macOS, iOS, Unix/Linux, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | Business Process Re-engineering (BPR) |
 | **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | TBA |
 | **Cloud:** AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | **Generative AI:** MSFT CoPilot, ChatGPT | TBA |
 | **MGT:** Project/Program Mgt, Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | TBA |
@@ -22,7 +22,7 @@
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | TBA |
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | TBA |
 | **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | TBA |
-| Robotic Process Automation (RPA), Automation, Business Process Re-engineering (BPR) | | TBA |
+| Robotic Process Automation (RPA), Automation | | TBA |
 
 **⚡ Fun Fact** 
 
