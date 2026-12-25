@@ -17,12 +17,12 @@
 | **Apple:** MDM, macOS, iOS, Unix/Linux, Scripting | Business Intelligence/BI, Data Visualization, Data Warehousing/Lakes | Business Process Re-engineering (BPR), Unified Modeling Language (UML), Systems Engineering & Design |
 | **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | Data-Driven Marketing, Consumer Insights, Market Research |
 | **Cloud:** AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | **Generative AI:** MSFT CoPilot, ChatGPT | Public Speaking, Toastmasters |
-| **MGT:** Project/Program Mgt, Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | TBA |
-| **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
+| **MGT:** Project/Program Mgt, Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | |
+| **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | |
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | TBA |
-| **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | TBA |
-| **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | TBA |
-| Robotic Process Automation (RPA), Automation | | TBA |
+| **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | |
+| **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | |
+| Robotic Process Automation (RPA), Automation | | |
 
 **⚡ Fun Fact** 
 
