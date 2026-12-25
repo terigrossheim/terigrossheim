@@ -15,7 +15,7 @@
 | IT/Tech | Data/AI | Other |
 | :---: | :---: | :--: |
 | **Apple:** MDM, macOS, iOS, Unix/Linux, Scripting | Business Intelligence/BI, Data Warehousing/Lakes | Business Process Re-engineering (BPR), Unified Modeling Language (UML), Systems Engineering & Design |
-| **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | TBA |
+| **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | Data-Driven Marketing, Consumer Insights, Market Research |
 | **Cloud:** AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | **Generative AI:** MSFT CoPilot, ChatGPT | TBA |
 | **MGT:** Project/Program Mgt, Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | TBA |
 | **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | TBA |
