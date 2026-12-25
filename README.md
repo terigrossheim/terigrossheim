@@ -22,7 +22,7 @@
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | |
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | |
 | **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | |
-| Robotic Process Automation (RPA), Automation | AI Agents | |
+| Robotic Process Automation (RPA), Automation | AI Agents, AI Workflows | |
 
 **⚡ Fun Fact** 
 
