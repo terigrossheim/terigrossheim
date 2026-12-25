@@ -19,7 +19,7 @@
 | **Cloud:** AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | **Generative AI:** MSFT CoPilot, ChatGPT | Public Speaking, Toastmasters |
 | **MGT:** Project/Program Mgt, Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | |
 | **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | |
-| **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | TBA |
+| **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | |
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | |
 | **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | |
 | Robotic Process Automation (RPA), Automation | | |
