@@ -35,6 +35,7 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 - 40+ tech/design/mgt certifications (check out my LinkedIn profile for complete list)
 
 **👩🏻‍⚕️ Professional Organizations**
+
 - **Audio Engineering Society:** 13+ year member, served on international & domestic committees:
 - Student Delegate Assembly Chair & Vice-Chair North America, Co-Editor of SDA website v1.0, Authored Technical Articles
 - Education Co-Chair for 3x conferences (125th SF, 126th Munich, 127th NYC)
