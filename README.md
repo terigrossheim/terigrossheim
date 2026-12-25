@@ -34,6 +34,10 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 - BM Recording Technology (cum laude), University of Wisconsin - Oshkosh
 - 40+ tech/design/mgt certifications (check out my LinkedIn profile for complete list)
 
+**👩🏻‍⚕️ Professional Organizations**
+- **Audio Engineering Society:** Served on international & domestic committees (Student Delegate Assembly, Education Co-Chair for 3x conferences, Chicago AES Section, DEI Committee, AI/ML Committee)
+- **Association of Computing Machinery (ACM):** Presenter, DC Chapter Co-Organizer
+
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
