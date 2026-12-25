@@ -36,7 +36,7 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 
 **👩🏻‍⚕️ Professional Organizations**
 - **Audio Engineering Society:** 13+ year member, served on international & domestic committees (Student Delegate Assembly, Education Co-Chair for 3x conferences, Chicago AES Section, DEI Committee, AI/ML Committee)
-- **Association of Computing Machinery (ACM):** Presenter, DC Chapter Co-Organizer
+- **Association of Computing Machinery (ACM):** Chicago Chapter Presenter/Panelist, DC Chapter Co-Organizer
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
