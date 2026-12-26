@@ -5,10 +5,9 @@
 **🧨 Impact**
 - Engineering leadership at IPO'd companies such as Jamf, CDW
 - IT Solutions Market Framework adopted by Booz Allen executive leadership, contributing to best fiscal year since 2010 IPO (stock +45% YoY FY24)
-- Corporate awards received at CDW (CHEERS), DePaul University (Staff Quality Award), Booz Allen Hamilton (Diamond Award - Cybersecurity)
 - 13+ year member of the Audio Engineering Society, which was awarded a Technical Merit GRAMMY (2023), same year as a published DEI group paper I contributed to
 - Media Arts Faculty Peer Award: Highest student usage of LMS by students among media arts faculty (The Illinois Institute of Art - Chicago)
-- I was part of the engineering team that built Apple's supply chain under CEO Tim Cook (Engineer @ Corporate Reseller Partners such as CDW, Connection). I would've been a Technical Program Manager (TPM) @ Apple, but had a non-compete agreement held against me, so could not accept the role
+- I was part of the engineering team that built Apple's supply chain under CEO Tim Cook (Engineer @ Corporate Reseller Partners such as CDW, Connection), resulting in a $1B+ revenue generation program (Apple @ Work)
 
 **✏️ Core Competencies** 
 
@@ -44,6 +43,12 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 - **Association of Computing Machinery (ACM):**
 - Chicago Chapter Presenter/Panelist
 - DC Chapter Co-Organizer
+
+**🏆 Awards**
+
+- CDW (CHEERS)
+- DePaul University (Staff Quality Award)
+- Booz Allen Hamilton (Diamond Award - Cybersecurity)
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
