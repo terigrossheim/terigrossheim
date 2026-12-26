@@ -8,7 +8,7 @@
 - 13+ year member of the Audio Engineering Society, which was awarded a Technical Merit GRAMMY (2023), same year as a published DEI group paper I contributed to
 - I was part of the engineering team that built Apple's supply chain under CEO Tim Cook (Engineer @ Corporate Reseller Partners such as CDW, Connection), resulting in a $1B+ revenue generation program (Apple @ Work)
 - As a Technology Manager, overhauled computing infrastructure for DePaul University School of Music for a stable, stream-lined environment leading to improved security, usability, performance, and management
-- As an SE leader at Jamf, created the company's channel sales engineering program, resulting in an annual recurring revenue (ARR) was +40% YoY (Q1-Q3 FY17)
+- As an SE leader at Jamf, created the company's channel sales engineering program, resulting in an annual recurring revenue (ARR) of +40% YoY (Q1-Q3 FY17)
 
 **✏️ Core Competencies** 
 
