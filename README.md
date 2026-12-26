@@ -48,7 +48,7 @@ Early in my career, I lived in the San Francisco Bay Area where I interned on a 
 - CDW (CHEERS)
 - DePaul University (Staff Quality Award)
 - Booz Allen Hamilton (Diamond Award - Cybersecurity)
-- Media Arts Faculty Peer Award: The Illinois Institute of Art - Chicago
+- Media Arts Faculty Peer Award - The Illinois Institute of Art - Chicago
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
