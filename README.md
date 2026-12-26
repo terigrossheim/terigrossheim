@@ -20,7 +20,7 @@
 | Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | **MGT:** Project/Program Mgt, People Management |
 | **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | Business Law (City of Chicago) |
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | |
-| **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile | **Platforms:** Google Vertex AI/BigQuery | |
+| **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile, UX/UI, AR/VR | **Platforms:** Google Vertex AI/BigQuery | |
 | **ITSM:** ServiceNow, FreshService  | Application Programming Interface (API), Model Context Protocol (MCP) | |
 | Robotic Process Automation (RPA), Automation | AI Agents, AI Workflows | |
 
