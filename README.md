@@ -15,7 +15,7 @@
 | IT/Tech | Data/AI | Other |
 | :---: | :---: | :--: |
 | **Apple:** MDM, macOS, iOS, Unix/Linux, Bash/Shell Scripting | Business Intelligence/BI, Data Visualization, Data Warehousing/Lakes | Business Process Re-engineering (BPR), Unified Modeling Language (UML), Systems Engineering & Design |
-| **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques, PKI | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | Data-Driven Marketing, Consumer Insights, Market Research |
+| **Infrastructure:** Storage, Cloud, Security/Cybersecurity, Performance, Migration Techniques, PKI | **Tools:** PowerBI, Informatica, Tableau, Stata, IBM SPSS | **Marketing:** Data-Driven Marketing, Consumer Insights, Market Research, Consumer Behavior |
 | **Cloud:** AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | **Generative AI:** MSFT CoPilot, ChatGPT | Public Speaking, Toastmasters |
 | Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | **MGT:** Project/Program Mgt, People Management |
 | **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | Business Law (City of Chicago) |
