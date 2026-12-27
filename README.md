@@ -19,7 +19,7 @@
 | **Cloud:** AWS, GCP, Kubernetes, SDN, DevOps/SecDevOps, Atlassian BitBucket | **Generative AI:** MSFT CoPilot, ChatGPT | Public Speaking, Toastmasters |
 | Atlassian Suite (JIRA/Confluence), Kanban | Intelligent Document Processing (IdP) | **MGT:** Project/Program Mgt, People Management |
 | **GRC:** Policy, Frameworks, NIST, RMF, FedRAMP | Responsible AI, Ethics | Business Law (City of Chicago) |
-| **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | **Business Core:** Finance, Operations, Accounting, Ethics, Management|
+| **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | **Business Core:** Finance, Operations, Accounting, Ethics, Economics|
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile, UX/UI, AR/VR | **Platforms:** Google Vertex AI/BigQuery | Startups, Entrepreneurship, Venture Capital  |
 | **ITSM:** ServiceNow, FreshService| Application Programming Interface (API), Model Context Protocol (MCP) | |
 | Robotic Process Automation (RPA), Automation | AI Agents, AI Workflows | |
