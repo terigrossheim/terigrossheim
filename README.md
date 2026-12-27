@@ -22,6 +22,7 @@
 | **Databases:** RDBS/MySQL, NoSQL | **Data:** Informatics, Machine Learning, Information Retrieval | **Business Core:** Finance, Operations, Accounting, Ethics, Economics|
 | **Front-End:** Adobe Creative Cloud, HTML/CSS/JavaScript, Mobile, UX/UI, AR/VR, 3D/CAD | **Platforms:** Google Vertex AI/BigQuery | Startups, Entrepreneurship, Venture Capital  |
 | **ITSM:** ServiceNow, FreshService| HL7, Application Programming Interface (API), Model Context Protocol (MCP) | |
+| **Networking:** Software Defined Networking (SDN), OSI | | |
 | Robotic Process Automation (RPA), Automation | AI Agents, AI Workflows | |
 
 **⚡ Fun Fact** 
