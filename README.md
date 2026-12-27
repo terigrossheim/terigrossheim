@@ -54,6 +54,7 @@ I worked and completed my studies in Indianapolis in the Informatics & Communica
 - DePaul University (Staff Quality Award)
 - Booz Allen Hamilton (Diamond Award - Cybersecurity)
 - Media Arts Faculty Peer Award, The Illinois Institute of Art - Chicago
+- Chancellor's Scholar Award, Indiana University
 
 <!--
 **terigrossheim/terigrossheim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
