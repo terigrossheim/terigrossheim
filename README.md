@@ -27,7 +27,9 @@
 
 **⚡ Fun Fact** 
 
-Early in my career, I lived in the San Francisco Bay Area where I interned on a multi-GRAMMY Award winning / nominated recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the audio industry. That piqued my trajectory into computing and helped me land a graduate assistantship at Indiana University, where I received full tuition to attend the School of Informatics, before it was named after ServiceNow Founder Fred Luddy. I worked at a startup called WaveMachine Labs after completing my IU graduate studies, whose product also had a Technical Excellence in Creativity (TEC) Award nomination in 2012.
+Early in my career, I lived in the San Francisco Bay Area where I interned on a multi-GRAMMY Award winning / nominated recording session as part of my undergraduate internships. The album was also awarded a NAMM Technical Excellence in Creativity Award (TEC), a prestigious award in the audio industry. That piqued my trajectory into computing and helped me land a graduate assistantship at Indiana University, where I received full tuition to attend the School of Informatics, before it was named after ServiceNow Founder Fred Luddy. I worked at a startup called WaveMachine Labs after completing my IU graduate studies, whose product also had a Technical Excellence in Creativity (TEC) Award nomination in 2012. 
+
+The campus where I worked and completed my studies in Indianapolis resides in the Informatics & Communications Technology Complex (ICTC), which also is the GlobalNOC of Internet2, a high-speed research network for academia and government use. More info on near future upgrades here: https://internet2.edu/updates-shaping-the-future-of-the-internet2-network-infrastructure/ 
 
 **🎓 Education**
 - MBA MIS/Consumer Insights, DePaul University Kellstadt Graduate School of Business
